@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Roscas Gourmet La Principal</title>
+<meta name="description" content="Muy pronto: Roscas Gourmet de La Principal. Preordena y te avisamos por WhatsApp el día del lanzamiento.">
+<meta name="theme-color" content="#170c06">
+<meta property="og:title" content="Roscas Gourmet La Principal">
+<meta property="og:description" content="Sé de los primeros en probarlas. Preordena por WhatsApp.">
+<meta property="og:image" content="img/compartir.jpg">
+<link rel="preload" as="image" href="img/logo.png">
+<link rel="preload" as="image" href="img/hero.webp">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body data-vista="espera" class="intro">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><linearGradient id="oro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d27c"/><stop offset="1" stop-color="#c58a22"/></linearGradient></defs>
+  <symbol id="i-corona" viewBox="0 0 48 28"><path d="M5 24 1.500 8l11 6.500L24 2l11.500 12.500 11-6.500L43 24z" fill="url(#oro)"/><circle cx="24" cy="2.500" r="2.500" fill="#f6d27c"/><circle cx="2" cy="7.500" r="2" fill="#f6d27c"/><circle cx="46" cy="7.500" r="2" fill="#f6d27c"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a9.900 9.900 0 0 0-8.500 15L2 22l5.200-1.400A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.100 8.100 0 1 1 12 20zm4.500-6c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.100-.6.8-.8 1-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.200-.4.700-1.300a.4.400 0 0 0 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 3 3 0 0 0-.9 2.200 5.200 5.200 0 0 0 1.100 2.700 11.800 11.800 0 0 0 4.500 4c1.700.7 2.300.8 3.200.6a2.700 2.700 0 0 0 1.700-1.200 2.200 2.200 0 0 0 .2-1.300c-.1-.1-.3-.2-.5-.300z"/></symbol>
+  <symbol id="i-campana" viewBox="0 0 32 32"><path d="M16 4v2m-9 17c2-2 2-4 2-8a7 7 0 0 1 14 0c0 4 0 6 2 8zm6 3a3 3 0 0 0 6 0"/></symbol>
+  <symbol id="i-caja" viewBox="0 0 32 32"><path d="m16 4 11 5v13l-11 6-11-6V9zM5 9l11 5.500L27 9M16 14.500V28M10.500 6.500l11 5.500v5"/></symbol>
+  <symbol id="i-reyes" viewBox="0 0 32 32"><path d="M6 25 3.500 11l7 4.500L16 7l5.500 8.500 7-4.500L26 25z"/></symbol>
+</svg>
+
+<!-- ============ CUENTA REGRESIVA ============ -->
+<main id="espera">
+  <img class="fondo" src="img/hero.webp" width="922" height="834" alt="Rosca gourmet con costra blanca, costra de cacao, hilos de chocolate, almendra y azúcar glass">
+  <div class="cartel">
+    <img class="logo" src="img/logo.png" width="1070" height="197" alt="La Principal, desde 1954">
+    <p class="proximo"><span>Próximamente</span></p>
+    <button id="corona" type="button" tabindex="-1" aria-hidden="true"><svg><use href="#i-corona"/></svg></button>
+    <h1><span class="roscas">Roscas</span> <span class="gourmet">Gourmet</span></h1>
+    <p class="edicion">Una edición especial que no te puedes perder</p>
+    <section class="reloj" aria-label="Tiempo para el lanzamiento">
+      <h2>Lanzamiento en:</h2>
+      <div role="timer">
+        <p><b id="d">00</b>Días</p><p><b id="h">00</b>Horas</p><p><b id="m">00</b>Minutos</p><p><b id="s">00</b>Segundos</p>
+      </div>
+    </section>
+    <div class="hueco"></div>
+    <section class="llamado">
+      <h2>¡Sé de los primeros en probarlas!</h2>
+      <p id="bajada">Preordena ahora por WhatsApp y recibe el aviso el día del lanzamiento.</p>
+      <button class="verde" id="abrir" type="button"><svg><use href="#i-wa"/></svg><span>Preordenar por WhatsApp</span></button>
+      <p id="fecha"></p>
+    </section>
+    <ul class="razones">
+      <li><svg><use href="#i-campana"/></svg>Recibe el aviso del lanzamiento</li>
+      <li><svg><use href="#i-caja"/></svg>Asegura<br>tu rosca</li>
+      <li><svg><use href="#i-reyes"/></svg>Sé de los primeros en disfrutarla</li>
+    </ul>
+  </div>
+</main>
+
+<!-- ============ MENÚ (se abre al llegar la fecha) ============ -->
+<div id="menu" hidden>
+  <div id="aviso-previa"><span>Vista previa del lanzamiento</span><button id="volver" type="button">Volver</button></div>
+  <header><img class="logo" src="img/logo.png" width="1070" height="197" alt="La Principal, desde 1954">
+    <h1><span class="roscas">Roscas</span> <span class="gourmet">Gourmet</span></h1><p>Ya están listas. Conócelas y arma tu pedido.</p></header>
+  <main>
+    <section id="escena" aria-label="Foto de la rosca">
+      <div id="lienzo"><img id="foto" alt=""><div id="puntos"></div></div>
+      <div id="sinfoto"><svg class="cor"><use href="#i-corona"/></svg></div>
+      <div id="vistas" role="group" aria-label="Vista de la rosca"></div>
+      <div id="globo" aria-live="polite"><span id="pico"></span><div id="tarjeta"><b></b><p></p></div></div>
+      <p id="pista">Toca los círculos</p>
+    </section>
+    <div class="crema">
+      <div id="sabores" role="group" aria-label="Elige tu rosca"></div>
+      <h2 id="nombre"></h2>
+      <p id="texto"></p>
+      <h3>Elige el tamaño</h3>
+      <div id="tamanos" role="group" aria-label="Tamaño"></div>
+      <button id="agregar" class="cafe" type="button">Agregar a mi pedido</button>
+      <h2 class="todas">Todas las roscas</h2>
+      <div id="precios"></div>
+    </div>
+  </main>
+  <footer><svg class="cor"><use href="#i-corona"/></svg><img class="logo" src="img/logo.png" width="1070" height="197" alt="La Principal, desde 1954"><p id="contacto"></p></footer>
+  <button id="barra" class="verde" type="button" hidden><span id="barra-n"></span><span>Ver mi pedido</span></button>
+</div>
+
+<!-- ============ PREORDEN ============ -->
+<dialog id="hoja" aria-labelledby="hoja-t">
+  <button class="cerrar" type="button" aria-label="Cerrar">×</button>
+  <form id="registro" novalidate>
+    <h2 id="hoja-t">Preordena tu rosca</h2>
+    <p>Déjanos tu WhatsApp. El día del lanzamiento te avisamos y te mandamos el menú para que elijas.</p>
+    <label for="nom">Tu nombre</label>
+    <input id="nom" name="nombre" autocomplete="given-name" maxlength="60" required>
+    <label for="tel">Tu WhatsApp (10 dígitos)</label>
+    <div class="tel"><span>+52</span><input id="tel" name="tel" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="55 5555 0100" maxlength="20" required></div>
+    <fieldset><legend>¿En qué sucursal la recoges?</legend><div class="pildoras dos" data-sucursales="suc"></div></fieldset>
+    <fieldset><legend>¿Cuántas roscas quieres?</legend>
+      <div class="pildoras">
+        <label><input type="radio" name="cant" value="1" checked><span>1</span></label>
+        <label><input type="radio" name="cant" value="2"><span>2</span></label>
+        <label><input type="radio" name="cant" value="3"><span>3</span></label>
+        <label><input type="radio" name="cant" value="4 o más"><span>4 o más</span></label>
+      </div></fieldset>
+    <input class="trampa" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="error" id="error" role="alert"></p>
+    <button class="verde" id="enviar" type="submit"><span>Preordenar</span></button>
+    <small>Al preordenar aceptas que La Principal te escriba por WhatsApp sobre sus roscas. No es un cobro.</small>
+  </form>
+  <div id="listo" hidden>
+    <svg class="cor"><use href="#i-corona"/></svg>
+    <h2 id="listo-t" tabindex="-1"></h2>
+    <p id="listo-p"></p>
+    <a class="verde" id="saludo" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span>Escribir a La Principal</span></a>
+    <button class="borde" id="compartir" type="button">Compartir con mi familia</button>
+    <p class="demo" id="demo" hidden>Modo de prueba: este registro todavía no se guarda. Falta conectar la hoja en config.js.</p>
+  </div>
+</dialog>
+
+<!-- ============ PEDIDO ============ -->
+<dialog id="pedido" aria-labelledby="pedido-t">
+  <button class="cerrar" type="button" aria-label="Cerrar">×</button>
+  <h2 id="pedido-t">Mi pedido</h2>
+  <ul id="lista"></ul>
+  <p id="total"></p>
+  <label for="ped-nom">Tu nombre</label><input id="ped-nom" autocomplete="given-name" maxlength="60">
+  <label for="ped-dia">¿Para qué día?</label><input id="ped-dia" type="date">
+  <fieldset><legend>¿En qué sucursal la recoges?</legend><div class="pildoras dos" data-sucursales="ped-suc"></div></fieldset>
+  <p class="error" id="ped-error" role="alert"></p>
+  <button class="verde" id="mandar" type="button"><svg><use href="#i-wa"/></svg><span>Pedir por WhatsApp</span></button>
+</dialog>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
